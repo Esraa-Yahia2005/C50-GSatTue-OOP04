@@ -3,7 +3,7 @@ using System;
 
 namespace Assignment4_oop
 {
-    public class ExpressShipment : Shipment
+    public class ExpressShipment : Shipment, ITrackable, IInsurable
     {
         public ExpressShipment(string trackingCode, decimal weight)
             : base(trackingCode, weight)
@@ -23,6 +23,14 @@ namespace Assignment4_oop
             Console.WriteLine($"Weight: {Weight}");
             Console.WriteLine($"Delivery Fee: {DeliveryFee}");
             Console.WriteLine($"Estimated Cost: {EstimatedCost}");
+        }
+        public string GetTrackingStatus()
+        {
+            return $"Shipment {TrackingCode} is Out for Delivery.";
+        }
+        public decimal CalculateInsurance()
+        {
+            return EstimatedCost * 0.08m;
         }
     }
 }

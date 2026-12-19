@@ -3,7 +3,7 @@ using System;
 
 namespace Assignment4_oop
 {
-    public class StandardShipment : Shipment, ITrackable
+    public class StandardShipment : Shipment, ITrackable, IInsurable
     {
         public StandardShipment(string trackingCode, decimal weight)
             : base(trackingCode, weight)
@@ -28,6 +28,11 @@ namespace Assignment4_oop
         public string GetTrackingStatus()
         {
             return $"Shipment {TrackingCode} is Ready.";
+        }
+
+        public decimal CalculateInsurance()
+        {
+            return EstimatedCost * 0.05m;
         }
     }
 }

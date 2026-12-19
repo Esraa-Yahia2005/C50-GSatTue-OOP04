@@ -29,5 +29,9 @@ namespace Assignment4_oop
         {
             return $"Shipment {TrackingCode} has been Delivered.";
         }
+        public decimal CalculateInsurance()
+        {
+            return EstimatedCost * 0.12m;
+        }
     }
 }
