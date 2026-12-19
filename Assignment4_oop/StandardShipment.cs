@@ -3,7 +3,7 @@ using System;
 
 namespace Assignment4_oop
 {
-    public class StandardShipment : Shipment
+    public class StandardShipment : Shipment, ITrackable
     {
         public StandardShipment(string trackingCode, decimal weight)
             : base(trackingCode, weight)
@@ -23,6 +23,11 @@ namespace Assignment4_oop
             Console.WriteLine($"Weight: {Weight}");
             Console.WriteLine($"Delivery Fee: {DeliveryFee}");
             Console.WriteLine($"Estimated Cost: {EstimatedCost}");
+        }
+
+        public string GetTrackingStatus()
+        {
+            return $"Shipment {TrackingCode} is Ready.";
         }
     }
 }
