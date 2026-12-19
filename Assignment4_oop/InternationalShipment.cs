@@ -3,7 +3,7 @@ using System;
 
 namespace Assignment4_oop
 {
-    public class InternationalShipment : Shipment, ITrackable
+    public class InternationalShipment : Shipment, IInsurable
     {
         public InternationalShipment(string trackingCode, decimal weight)
             : base(trackingCode, weight)

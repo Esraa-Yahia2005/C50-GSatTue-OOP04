@@ -9,7 +9,7 @@ namespace Assignment4_oop
         private string description;
         private decimal weight;
         private decimal deliveryFee;
-       // private DeliveryAddress destination;
+        //private DeliveryAddress destination;
 
         public string TrackingCode
         {
