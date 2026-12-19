@@ -90,19 +90,9 @@ namespace Assignment4_oop
 
         #region Q1
 
-        public virtual decimal EstimatedCost
-        {
-            get { return Weight * 10; }
-        }
+        public abstract decimal EstimatedCost { get; }
 
-        public virtual void PrintShipment()
-        {
-            Console.WriteLine($"Tracking Code: {TrackingCode}");
-            Console.WriteLine($"Description: {Description}");
-            Console.WriteLine($"Weight: {Weight}");
-            Console.WriteLine($"Delivery Fee: {DeliveryFee}");
-            Console.WriteLine($"Estimated Cost: {EstimatedCost}");
-        }
+        public abstract void PrintShipment();
 
         public void UpdateWeight(decimal newWeight)
         {
